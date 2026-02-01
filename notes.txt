@@ -3,3 +3,4 @@ Version from conflict-test
 Line 2: Git tracks changes, not just files.
 Line 3: HEAD is the pointer.
 added for test
+New staged change
